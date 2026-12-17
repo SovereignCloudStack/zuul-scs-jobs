@@ -73,6 +73,7 @@
       ansible.builtin.command: cat /etc/os-release
       register: cat_result
       changed_when: false
+      failed_when: false
     - name: "output os"
       ansible.builtin.debug:
         var: cat_result.stdout
