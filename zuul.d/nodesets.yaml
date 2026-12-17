@@ -28,3 +28,9 @@
     nodes:
       - name: fedora-pod
         label: pod-fedora-40
+
+- nodeset:
+    name: pod-fedora-44
+    nodes:
+      - name: fedora-pod
+        label: pod-fedora-44

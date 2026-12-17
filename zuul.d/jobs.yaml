@@ -37,7 +37,7 @@
     parent: tox-linters
     description:
       run `tox -e linters` in a fedora pod
-    nodeset: pod-fedora-40
+    nodeset: pod-fedora-44
 
 - semaphore:
     name: semaphore-openstack-access
@@ -53,7 +53,6 @@
       - semaphore-openstack-access
     allowed-projects:
       - SovereignCloudStack/zuul-config
-      - SovereignCloudStack/k8s-cluster-api-provider
       - SovereignCloudStack/cluster-stacks
     vars:
       cloud: "gx-scs-zuul"
