@@ -53,7 +53,6 @@
       - semaphore-openstack-access
     allowed-projects:
       - SovereignCloudStack/zuul-config
-      - SovereignCloudStack/k8s-cluster-api-provider
       - SovereignCloudStack/cluster-stacks
     vars:
       cloud: "gx-scs-zuul"
