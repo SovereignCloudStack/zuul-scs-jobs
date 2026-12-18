@@ -29,7 +29,7 @@
 
             Container Hash
 
-    nodeset: pod-fedora-40
+    nodeset: pod-fedora-44
     pre-run: playbooks/sbom/pre.yaml
     run: playbooks/sbom/run-containers.yaml
 
@@ -39,7 +39,7 @@
     description: |
       Produce SBOM for the container images using syft and trivy scanners and
       upload it to DependencyTrack.
-    nodeset: pod-fedora-40
+    nodeset: pod-fedora-44
     post-run: playbooks/sbom/post-sbom.yaml
     vars:
       dependencytrack_vault_secret_path: "dependency-track/main"

@@ -64,3 +64,11 @@
         - "zuul_vault_addr is defined"
         - "zuul_base_vault_token_path is defined"
         - "zuul_vault is defined and zuul_vault.vault_role_id is defined"
+
+# Debugging
+- name: "Dump python3 info"
+  hosts: localhost
+  tasks:
+    - name: which python
+      ansible.builtin.raw: "{{ ansible_python_interpreter }} -c 'import sys, packaging; print(sys.version)'"
+

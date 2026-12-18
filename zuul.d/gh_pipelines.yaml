@@ -109,7 +109,8 @@
         - event: pull_request_review
           action:
             - submitted
-          state: approved
+          state: 
+            - approved
         - event: pull_request
           action:
             - comment
@@ -117,7 +118,9 @@
         - event: pull_request_review
           action:
             - dismissed
-          state: request_changes
+          state:
+            - changes_requested
+            - dismissed
         - event: pull_request
           action:
             - status
