@@ -69,22 +69,6 @@
 - name: "Dump python3 info"
   hosts: localhost
   tasks:
-    - name: "info on os"
-      ansible.builtin.command: cat /etc/os-release
-      register: cat_result
-      changed_when: false
-      failed_when: false
-    - name: "output os"
-      ansible.builtin.debug:
-        var: cat_result.stdout
-    - name: "info on python"
-      ansible.builtin.shell: ls -ld /usr/lib/python3*/site-packages/packaging
-      register: ls_result
-      changed_when: false
-      failed_when: false
-    - name: "output py packaging"
-      ansible.builtin.debug:
-        var: ls_result.stdout
-
-
+    - name: which python
+      ansible.builtin.raw: "{{ ansible_python_interpreter }} -c 'import sys, packaging; print(sys.version)'"
 
